@@ -1,0 +1,5 @@
+run 1 largest log gap between market-clearing and solved wages, all years after 1990: 9.85e-05; mass of workers 1.000000000000 1.000000000000, firms 1.000000000000 1.000000000000
+run 2 largest log gap between market-clearing and solved wages, all years after 1990: 8.16e-05; mass of workers 1.000000000000 1.000000000000, firms 1.000000000000 1.000000000000
+average real wage effect 2019, own price index: 0.822068
+six groups [[0.3927, 0.9323], [-5.3613, 1.2622], [3.3034, 0.8414]]
+cpi gap to file 2.2e-16

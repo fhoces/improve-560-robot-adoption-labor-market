@@ -1,0 +1,8 @@
+choice	options	chosen	why	where
+version of the paper	2019 job market paper; working paper of 28 November 2021	2021	decided by the project lead on 23 December 2026; the repository says it belongs to that paper	2021 paper, footnote 17, PDF page 31
+commit of the repository	8b27d565 (4 December 2021, the last); b7ba0fe6 (16 July 2021, the first)	8b27d565	its inputs equal the parameters printed in the paper; the only change after the paper's date is a deleted system file	PDF pages 18, 58, 59
+number that decides	+0.82 percent; 0.8 percent in the prose	+0.82	most digits printed	title of Figure 5, PDF page 33
+match rule	4 percent; 4 percent and rounding to 0.82	both parts	average welfare, +0.85, lies inside the 4 percent band	PDF page 35
+start of the solver	the author's; a far one	the author's decides, the far one checks	the author's start for the Baseline is close to the stored solution	input/init.mat
+limit of rounds, far start	60; 300	300	a longer way to go; the tolerances stay the author's	input/sol.mat
+weights of average welfare	Baseline 2019; No Robots 2019	Baseline 2019	the author's code has no average welfare line; the choice follows the average wage there	our code/compare.py

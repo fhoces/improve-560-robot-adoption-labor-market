@@ -1,0 +1,16 @@
+PASS deciding number, author's start: 0.8221 against +0.82 printed (within 4 percent and rounds to 0.82)
+PASS deciding number, far start: 0.8221 against +0.82 printed (same rule)
+PASS deciding number, 0.822068, against the author's stored solution: gap 2e-14
+PASS wage paths against the stored ones, author's start, Baseline: largest log gap 6.7e-16 (limit 0.001); largest gap of a firm cell 1.7e-16, of a worker cell 9.1e-18
+PASS wage paths against the stored ones, author's start, counterfactual: largest log gap 6.7e-16 (limit 0.001); largest gap of a firm cell 3.3e-16, of a worker cell 9.5e-18
+PASS wage paths against the stored ones, far start, Baseline: largest log gap 4.9e-05 (limit 0.005); largest gap of a firm cell 1.2e-08, of a worker cell 7.2e-08
+PASS wage paths against the stored ones, far start, counterfactual: largest log gap 5.0e-06 (limit 0.005); largest gap of a firm cell 3.3e-16, of a worker cell 6.0e-09
+PASS wage paths against the stored ones, temporary tax, Baseline: largest log gap 6.7e-16 (limit 0.001); largest gap of a firm cell 1.7e-16, of a worker cell 9.1e-18
+PASS wage paths against the stored ones, temporary tax, counterfactual: largest log gap 6.7e-16 (limit 0.001); largest gap of a firm cell 1.4e-16, of a worker cell 1.0e-17
+PASS wage paths against the stored ones, permanent tax, Baseline: largest log gap 6.7e-16 (limit 0.001); largest gap of a firm cell 1.7e-16, of a worker cell 9.1e-18
+PASS wage paths against the stored ones, permanent tax, counterfactual: largest log gap 8.9e-16 (limit 0.001); largest gap of a firm cell 1.4e-16, of a worker cell 9.1e-18
+PASS Table 4: all 16 values equal the author's stored table
+INFO 27 of 28 printed numbers within 4 percent or the printed digits; the others: adopters in 2029, TaxTemp, percent 47.49 against 50
+INFO within 4 percent but not to the printed digits: adopters in 2029, Baseline, percent 56.24 against 58; adopters in 2029, TaxPerm, percent 51.37 against 53
+INFO adopters in model year 2029, percent, no tax, temporary, permanent: 56.2, 47.5, 51.4 (the text prints 58, 50 and 53 for 2029)
+INFO adopters in model year 2030, percent, no tax, temporary, permanent: 58.4, 50.1, 53.2 (the text prints 58, 50 and 53 for 2029)
