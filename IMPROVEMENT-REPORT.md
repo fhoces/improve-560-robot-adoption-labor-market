@@ -5,8 +5,8 @@
 | Study | Robot Adoption and Labor Market Dynamics |
 | Authors | Anders Humlum, 2021 |
 | Version used | Working paper of 28 November 2021, https://andershumlum.com/s/humlumJMP.pdf. The project lead chose it on 23 December 2026, in place of the job market paper of 15 November 2019 |
-| Census score before | 4 of 7: licensed software needed (Matlab); code and processed inputs public, Danish registers private |
-| Census score after | 6 of 7: the model solves from its processed inputs and the main output matches. Marks: "the author's code in GNU Octave with our stand-ins", "processed inputs" |
+| Census score before | 3 of 6: licensed software needed (Matlab); code and processed inputs public, Danish registers private |
+| Census score after | 5 of 6: the model solves from its processed inputs and the main output matches. Marks: "the author's code in GNU Octave with our stand-ins", "processed inputs" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (reading, plan, runs, this report; a second agent on the same model for the second check), under the census project's improvement protocol |
 | Cost | 13.79 dollars at API list prices: 6.69 for the searches, the code and its checks and 7.10 for the second check and this repository |
@@ -83,7 +83,7 @@ times, three of them from a clean folder with the author's files fetched again. 
 
 ## 5. What it does not do
 - It does not estimate anything. The parameters and the calibrated paths are taken from the author's files. The registers behind them are
-  private, so level 7 is out of reach.
+  private, so level 6 is out of reach.
 - It does not test the model or its assumptions. It shows that the published code and inputs give the published number.
 - It does not reproduce the 2019 paper, which prints +0.76. The repository holds the inputs of 2021.
 - It does not redraw the figures. It does not run the extensions with robot depreciation, with fixed labor supply, or with the effect on
